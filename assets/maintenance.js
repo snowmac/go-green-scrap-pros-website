@@ -4,7 +4,7 @@
 //         is shown.
 // false = normal operation. Flip this one flag back to false to reopen the
 //         site — no other files need to change.
-window.MAINTENANCE_MODE = true;
+window.MAINTENANCE_MODE = false;
 // ─────────────────────────────────────────────────────────────────────────
 
 (function () {
